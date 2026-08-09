@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+{% block container %}
+  <h2>
+    Coffee Selection
+  </h2>
+  <ul>
+    {% for brew in brews %}
+       <li>{{brew}}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

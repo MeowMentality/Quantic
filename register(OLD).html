@@ -1,0 +1,16 @@
+
+{% extends "layout.html" %}
+{% block container %}
+<form action="/register" method="POST">
+        <input type="text" placeholder="username..." name="uname"/><br>
+        <input type="password" placeholder="password..." name="pword"/><br>
+        <input type="password" placeholder="confirm password..." name="confirm"/><br>
+        <button type="submit">Submit</button>
+        <h3>{{message}}</h3>
+        <ul>
+            {% for error in errors %}
+                <li>{{error}}</li>
+            {% endfor %}
+        </ul>
+</form>
+{% endblock %}
